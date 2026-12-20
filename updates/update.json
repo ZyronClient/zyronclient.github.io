@@ -1,22 +1,18 @@
 {
-  "version": "0.1.2",
+  "version": "0.1.3",
   "notes": [
-    "Ушки в гардеробе: кошка, лиса, кролик, волк, мишка, панда",
-    "Новая шапка — ушанка",
-    "Хотбар: рамка перетекает между слотами",
-    "Плавные уведомления Zyron вместо ванильных",
-    "Размытие фона за инвентарём и чатом",
-    "Плашка «Доступно обновление» с кнопкой «Обновить»"
+    "Новая функция Low Fire — полностью убирает огонь с экрана, когда горишь",
+    "Первый запуск: клиент скачивается сам"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.2.zup",
-    "sha256": "26c0d1db2ec49d69bb71239e0feaf9d287d02296a9a9469d44f5a1e177037b2c",
-    "size": 2437634
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.3.zup",
+    "sha256": "991b51bfb469a54316c6ffdce908d274511491fda0eb51adbd8016561e0fa37d",
+    "size": 2437963
   },
   "core": {
-    "version": "0.1.1",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.1.pak",
-    "sha256": "55131603ef209b39443ffb149cada685a0a494fea88abb93125ce2984452ae33",
-    "size": 10414176
+    "version": "0.1.2",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.2.pak",
+    "sha256": "b3bacae55b90e2acc2d90cb25ccd7c1ffc9fc841f62bfaf239f9e0824c5b221a",
+    "size": 10414944
   }
 }
