@@ -1,0 +1,21 @@
+{
+  "version": "0.1.1",
+  "notes": [
+    "Ушки в гардеробе: кошка, лиса, кролик, волк, мишка, панда",
+    "Новая шапка — ушанка",
+    "Хотбар: рамка перетекает между слотами",
+    "Плавные уведомления Zyron вместо ванильных",
+    "Размытие фона за инвентарём и чатом"
+  ],
+  "app": {
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.1.zup",
+    "sha256": "60031665f2973edb2ba9efdb4c70fd8e15a3cf6d3cdbbdacc9ec9f2d59efa94e",
+    "size": 2435232
+  },
+  "core": {
+    "version": "0.1.1",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.1.pak",
+    "sha256": "55131603ef209b39443ffb149cada685a0a494fea88abb93125ce2984452ae33",
+    "size": 10414176
+  }
+}
