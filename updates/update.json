@@ -1,21 +1,24 @@
 {
-  "version": "0.1.6",
+  "version": "1.0.0",
   "notes": [
-    "Новые шляпы, очки, хвосты, ауры и длинные шарфы",
-    "Маски и питомец на плече",
-    "Новые эффекты убийства: конфетти, призрак, портал",
-    "Auto GG: gg после игры и ez после убийства",
-    "Зум плавнее, с настройкой скорости"
+    "Zyron 1.0!",
+    "Велосипеды и мотоциклы с крутящимися колёсами и наклоном в поворотах (видишь только ты)",
+    "Экзоброня — детализированный костюм в 3 цветах",
+    "Джетпак с пламенем, объёмный плащ героя",
+    "Корона серии, светящиеся кроссовки, двойник, зонтик в дождь, звёздный нимб, ушанка со снегом",
+    "Снеговик-компаньон, накидки, наплечники, варежки, сумка, колокольчик питомца",
+    "Пузырь печати над головой, эффект входа, брызги и пар над водой",
+    "Лаунчер: пинг серверов, сюрприз дня, тема по времени суток"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.6.zup",
-    "sha256": "495da1601f8f281434652ac62f292e81c9c4b2b5f3845c4287e0029e59824510",
-    "size": 2443409
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.0.zup",
+    "sha256": "b0ca2fe57613505ee1e37cc7260ed0f3c2c63eb8956201a76ec26efe0fc69c01",
+    "size": 2447949
   },
   "core": {
-    "version": "0.1.5",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.5.pak",
-    "sha256": "a6ad1a96a7ecc5753001010bb8a187ddc32ebfa4780689ab873077f1baf30edc",
-    "size": 10479424
+    "version": "1.0.0",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.0.pak",
+    "sha256": "7860f81d1b7aca3d28ecc907bea104431f8e7b30b1c2f0b3d562ab265c22adea",
+    "size": 10554512
   }
 }
