@@ -1,19 +1,21 @@
 {
-  "version": "0.1.5",
+  "version": "0.1.6",
   "notes": [
-    "FPS Boost ставит режим Быстро и прячет дальние сундуки",
-    "Новые Target ESP с выбором цвета",
-    "Свитер заменяет нагрудник"
+    "Новые шляпы, очки, хвосты, ауры и длинные шарфы",
+    "Маски и питомец на плече",
+    "Новые эффекты убийства: конфетти, призрак, портал",
+    "Auto GG: gg после игры и ez после убийства",
+    "Зум плавнее, с настройкой скорости"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.5.zup",
-    "sha256": "07fb09e7f8eb98dc8b92e908d8d07ee585247096281b2ab0a81108445fda8fa9",
-    "size": 2443408
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.6.zup",
+    "sha256": "495da1601f8f281434652ac62f292e81c9c4b2b5f3845c4287e0029e59824510",
+    "size": 2443409
   },
   "core": {
-    "version": "0.1.4",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.4.pak",
-    "sha256": "3dd40bc69a645aae9dd568f852d301de74bef990cb0d6147a7f6d53998e5f41a",
-    "size": 10452800
+    "version": "0.1.5",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.5.pak",
+    "sha256": "a6ad1a96a7ecc5753001010bb8a187ddc32ebfa4780689ab873077f1baf30edc",
+    "size": 10479424
   }
 }
