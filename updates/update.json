@@ -1,22 +1,19 @@
 {
-  "version": "0.1.4",
+  "version": "0.1.5",
   "notes": [
-    "Low Shield, Low Totem (тотем меньше), Death Fade",
-    "Low Fire: огонь на земле ниже",
-    "Новогодний свитер, наушники, шлейф элитры",
-    "Значок Zyron у ника",
-    "Друзья в лаунчере",
-    "Мягкий звук кнопок"
+    "FPS Boost ставит режим Быстро и прячет дальние сундуки",
+    "Новые Target ESP с выбором цвета",
+    "Свитер заменяет нагрудник"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.4.zup",
-    "sha256": "0da1ff087df8bda26e15ca8eb187cc521400a5963eed5792130249c39e16f923",
-    "size": 2443409
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-0.1.5.zup",
+    "sha256": "07fb09e7f8eb98dc8b92e908d8d07ee585247096281b2ab0a81108445fda8fa9",
+    "size": 2443408
   },
   "core": {
-    "version": "0.1.3",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.3.pak",
-    "sha256": "4ef328504515645585d06a7e52032a8f1f4277118402294d60c4a1e4d1de6744",
-    "size": 10446640
+    "version": "0.1.4",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-0.1.4.pak",
+    "sha256": "3dd40bc69a645aae9dd568f852d301de74bef990cb0d6147a7f6d53998e5f41a",
+    "size": 10452800
   }
 }
