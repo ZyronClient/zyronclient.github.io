@@ -1,20 +1,21 @@
 {
-  "version": "1.0.1",
+  "version": "1.0.2",
   "notes": [
-    "Новый стиль: морозное стекло со снегом и сосульками на всех панелях HUD",
-    "Компактная водянка: логотип, ник, FPS, пинг",
-    "Новые клавиши WASD, меню паузы и меню клиента в новом стиле",
-    "Новое главное меню и выбор фона с превью"
+    "Fixed: all features turning on by themselves after pressing media/Fn keys",
+    "The whole client is in English",
+    "Frost style: feature cards, hotbar, target HUD",
+    "Main menu background: only Blocks or your own picture",
+    "FakePlayer: only an axe breaks the shield"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.1.zup",
-    "sha256": "c479016aab0ec1d2acd931864b9750e42c08e361ffc1e2206d692a54c5a89d63",
-    "size": 2447948
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.2.zup",
+    "sha256": "5991359b8d07148101ce3f8731657eac7f40ad8aa0013d66f0eea18ba248787b",
+    "size": 2447949
   },
   "core": {
-    "version": "1.0.1",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.1.pak",
-    "sha256": "155f21810b43ff221556f5967c4e6e6ec12c7e49360848957cb7177729967280",
-    "size": 10752976
+    "version": "1.0.2",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.2.pak",
+    "sha256": "148554fe775fbb43aa81f919257d24dcb0e7948ace08b3594a61e35d73a5888e",
+    "size": 10703488
   }
 }
