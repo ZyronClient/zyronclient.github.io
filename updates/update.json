@@ -1,24 +1,20 @@
 {
-  "version": "1.0.0",
+  "version": "1.0.1",
   "notes": [
-    "Zyron 1.0!",
-    "Велосипеды и мотоциклы с крутящимися колёсами и наклоном в поворотах (видишь только ты)",
-    "Экзоброня — детализированный костюм в 3 цветах",
-    "Джетпак с пламенем, объёмный плащ героя",
-    "Корона серии, светящиеся кроссовки, двойник, зонтик в дождь, звёздный нимб, ушанка со снегом",
-    "Снеговик-компаньон, накидки, наплечники, варежки, сумка, колокольчик питомца",
-    "Пузырь печати над головой, эффект входа, брызги и пар над водой",
-    "Лаунчер: пинг серверов, сюрприз дня, тема по времени суток"
+    "Новый стиль: морозное стекло со снегом и сосульками на всех панелях HUD",
+    "Компактная водянка: логотип, ник, FPS, пинг",
+    "Новые клавиши WASD, меню паузы и меню клиента в новом стиле",
+    "Новое главное меню и выбор фона с превью"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.0.zup",
-    "sha256": "b0ca2fe57613505ee1e37cc7260ed0f3c2c63eb8956201a76ec26efe0fc69c01",
-    "size": 2447949
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.1.zup",
+    "sha256": "c479016aab0ec1d2acd931864b9750e42c08e361ffc1e2206d692a54c5a89d63",
+    "size": 2447948
   },
   "core": {
-    "version": "1.0.0",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.0.pak",
-    "sha256": "7860f81d1b7aca3d28ecc907bea104431f8e7b30b1c2f0b3d562ab265c22adea",
-    "size": 10554512
+    "version": "1.0.1",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.1.pak",
+    "sha256": "155f21810b43ff221556f5967c4e6e6ec12c7e49360848957cb7177729967280",
+    "size": 10752976
   }
 }
