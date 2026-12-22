@@ -1,17 +1,24 @@
 {
-  "version": "1.0.6",
+  "version": "1.0.7",
   "notes": [
-    "Новый промокод на монеты"
+    "Календарь подарков на каждый месяц и 16 достижений с наградами",
+    "Награды не только монетами: спины, ускорители, титулы и рамки",
+    "Колесо: 30 и 45 монет вместо 20 и 30, в минус уходишь редко",
+    "Титулы дают бонусы, новый титул Сигма со всеми бонусами сразу",
+    "Титул в игре над ником красивой лентой",
+    "Своя аватарка в рамке",
+    "Zyron Prime: ключи и особая косметика",
+    "Настройки клиента больше не сбрасываются"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.6.zup",
-    "sha256": "00d846056da44b31c69f0c3f5dc78c674403debca7d072234ef38327e0f91ffb",
-    "size": 2473825
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.7.zup",
+    "sha256": "7a7b02b6f34b8c9b0ec408fece39d6fa9bc58fc0bc193d9ed75e647544b46be6",
+    "size": 2489592
   },
   "core": {
-    "version": "1.0.5",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.5.pak",
-    "sha256": "91b2c6600d46449dda6dd6ea8daaca8eecd8e9f143e997b2c50bcdaf7c74bfee",
-    "size": 10715440
+    "version": "1.0.6",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.6.pak",
+    "sha256": "c5681fcb0ed00a8fc76256ee9fc23efe910c3eb8622f41b4afee7639816d2b59",
+    "size": 10730000
   }
 }
