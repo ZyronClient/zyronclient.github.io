@@ -1,14 +1,12 @@
 {
-  "version": "1.0.5",
+  "version": "1.0.6",
   "notes": [
-    "Колесо, монеты, магазин, задания и промокоды теперь работают без сервера",
-    "Золотой и радужный ник и рамки видны на твоей карточке в лаунчере",
-    "Чат Zyron и топ недели убраны"
+    "Новый промокод на монеты"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.5.zup",
-    "sha256": "69329f4899124bcfa9e24336beab43ad3ed0af993a37397fd1a830efa499f580",
-    "size": 2473780
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.6.zup",
+    "sha256": "00d846056da44b31c69f0c3f5dc78c674403debca7d072234ef38327e0f91ffb",
+    "size": 2473825
   },
   "core": {
     "version": "1.0.5",
