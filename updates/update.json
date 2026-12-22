@@ -1,20 +1,19 @@
 {
-  "version": "1.0.3",
+  "version": "1.0.4",
   "notes": [
-    "Костюм Санты и эмоция «Слепить снеговика»",
-    "Чат Zyron: личные сообщения по заявке, в лаунчере и в игре (.z Ник текст)",
-    "Колесо Zyron: монеты за время в игре, спины, ключ на 10 дней",
-    "Магазин косметики, ежедневные задания, топ недели и промокоды"
+    "Исправлено: FPSBoost больше не сбрасывает настройки Sodium и графики при каждом запуске",
+    "Колесо: новые шансы, в среднем спин приносит больше, чем стоит (до 15 спинов в день)",
+    "Чат Zyron: поиск показывает только игроков Zyron, заявку можно отправить только им"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.3.zup",
-    "sha256": "3e91d1dbd9b6ab38a6ddfb8821bba2d96709f3ac5a1330113a636e028baddb88",
-    "size": 2479123
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.4.zup",
+    "sha256": "29275f6480d75734859b83b1a5d0ad1581b75fbfc5d6aa29e03069e7774f1762",
+    "size": 2480027
   },
   "core": {
-    "version": "1.0.3",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.3.pak",
-    "sha256": "c83602a7324dba38b448de2a049565c0dbd3dd6c397143d226f49ee19f7b4faa",
-    "size": 10729088
+    "version": "1.0.4",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.4.pak",
+    "sha256": "32ac1c6311c26ca9bb070886e2e72a6c51528a7c1e39011e01be5fefc961a5fb",
+    "size": 10729216
   }
 }
