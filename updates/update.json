@@ -1,19 +1,19 @@
 {
-  "version": "1.0.4",
+  "version": "1.0.5",
   "notes": [
-    "Исправлено: FPSBoost больше не сбрасывает настройки Sodium и графики при каждом запуске",
-    "Колесо: новые шансы, в среднем спин приносит больше, чем стоит (до 15 спинов в день)",
-    "Чат Zyron: поиск показывает только игроков Zyron, заявку можно отправить только им"
+    "Колесо, монеты, магазин, задания и промокоды теперь работают без сервера",
+    "Золотой и радужный ник и рамки видны на твоей карточке в лаунчере",
+    "Чат Zyron и топ недели убраны"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.4.zup",
-    "sha256": "29275f6480d75734859b83b1a5d0ad1581b75fbfc5d6aa29e03069e7774f1762",
-    "size": 2480027
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.5.zup",
+    "sha256": "69329f4899124bcfa9e24336beab43ad3ed0af993a37397fd1a830efa499f580",
+    "size": 2473780
   },
   "core": {
-    "version": "1.0.4",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.4.pak",
-    "sha256": "32ac1c6311c26ca9bb070886e2e72a6c51528a7c1e39011e01be5fefc961a5fb",
-    "size": 10729216
+    "version": "1.0.5",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.5.pak",
+    "sha256": "91b2c6600d46449dda6dd6ea8daaca8eecd8e9f143e997b2c50bcdaf7c74bfee",
+    "size": 10715440
   }
 }
