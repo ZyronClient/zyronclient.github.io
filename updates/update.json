@@ -1,19 +1,13 @@
 {
-  "version": "1.0.7",
+  "version": "1.0.8",
   "notes": [
-    "Календарь подарков на каждый месяц и 16 достижений с наградами",
-    "Награды не только монетами: спины, ускорители, титулы и рамки",
-    "Колесо: 30 и 45 монет вместо 20 и 30, в минус уходишь редко",
-    "Титулы дают бонусы, новый титул Сигма со всеми бонусами сразу",
-    "Титул в игре над ником красивой лентой",
-    "Своя аватарка в рамке",
-    "Zyron Prime: ключи и особая косметика",
-    "Настройки клиента больше не сбрасываются"
+    "Новые промокоды на монеты",
+    "Обновления находятся даже при медленном интернете"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.7.zup",
-    "sha256": "7a7b02b6f34b8c9b0ec408fece39d6fa9bc58fc0bc193d9ed75e647544b46be6",
-    "size": 2489592
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.8.zup",
+    "sha256": "419670f0a5c571bf0ddaeed76bf24c29cfc4bb385bee4e2f54f987a981e81953",
+    "size": 2507779
   },
   "core": {
     "version": "1.0.6",
