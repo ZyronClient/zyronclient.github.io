@@ -1,21 +1,20 @@
 {
-  "version": "1.0.2",
+  "version": "1.0.3",
   "notes": [
-    "Fixed: all features turning on by themselves after pressing media/Fn keys",
-    "The whole client is in English",
-    "Frost style: feature cards, hotbar, target HUD",
-    "Main menu background: only Blocks or your own picture",
-    "FakePlayer: only an axe breaks the shield"
+    "Костюм Санты и эмоция «Слепить снеговика»",
+    "Чат Zyron: личные сообщения по заявке, в лаунчере и в игре (.z Ник текст)",
+    "Колесо Zyron: монеты за время в игре, спины, ключ на 10 дней",
+    "Магазин косметики, ежедневные задания, топ недели и промокоды"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.2.zup",
-    "sha256": "5991359b8d07148101ce3f8731657eac7f40ad8aa0013d66f0eea18ba248787b",
-    "size": 2447949
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.3.zup",
+    "sha256": "3e91d1dbd9b6ab38a6ddfb8821bba2d96709f3ac5a1330113a636e028baddb88",
+    "size": 2479123
   },
   "core": {
-    "version": "1.0.2",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.2.pak",
-    "sha256": "148554fe775fbb43aa81f919257d24dcb0e7948ace08b3594a61e35d73a5888e",
-    "size": 10703488
+    "version": "1.0.3",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.3.pak",
+    "sha256": "c83602a7324dba38b448de2a049565c0dbd3dd6c397143d226f49ee19f7b4faa",
+    "size": 10729088
   }
 }
