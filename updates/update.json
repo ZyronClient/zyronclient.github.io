@@ -1,21 +1,18 @@
 {
-  "version": "1.0.9",
+  "version": "1.0.10",
   "notes": [
-    "Своя музыка в лаунчере и в игре",
-    "Новогоднее событие до 10 января и наборы со скидкой",
-    "Костюмы рыцаря, ниндзя и космонавта",
-    "Новые небеса и физика предметов",
-    "Настройки графики больше не сбрасываются"
+    "Меню музыки в игре на M: Spotify и YouTube",
+    "Музыка убрана из лаунчера"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.9.zup",
-    "sha256": "16a3f6f2f6b5004323f8056ad5552e5577d685a144031cce621e52822c9850c4",
-    "size": 2523673
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.10.zup",
+    "sha256": "5825aac13c7442db2377aa84aa6d33f16e94f788b04e429b189096e353e4a370",
+    "size": 2516966
   },
   "core": {
-    "version": "1.0.7",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.7.pak",
-    "sha256": "109b8b2fdb2b05544c62cb8b50b3297d0b0219a56eb8d7a3de2c32683eb95944",
-    "size": 10739504
+    "version": "1.0.8",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.8.pak",
+    "sha256": "e93f803b7b2ca404cdded1550db9182aab07e0edf8b30d2fc1febc6fc19e5111",
+    "size": 10743600
   }
 }
