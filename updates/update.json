@@ -1,20 +1,20 @@
 {
-  "version": "1.0.16",
+  "version": "1.0.17",
   "notes": [
-    "Музыка прямо в игре: Audius, радио и свои файлы без входа",
-    "Новое меню Zyron Music на клавише M",
-    "Введи песню, нажми Enter, и она включится, если есть в Audius",
-    "Окно YouTube Music в лаунчере"
+    "Вкладка Player с музыкой в меню клиента",
+    "YouTube Music без входа: напиши песню, и она включится сама",
+    "Песни Spotify открываются в приложении Spotify",
+    "Значки музыкальных сервисов"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.16.zup",
-    "sha256": "49ef134ffcfa0a0a72a0a955cbc10d7933d937a5529d3ece945945a0bbc0453b",
-    "size": 3382925
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.17.zup",
+    "sha256": "c862d439ce64843d0ac5a5d8aa82c786053406830987af0b1c25ba1ebb30d999",
+    "size": 3384029
   },
   "core": {
-    "version": "1.0.14",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.14.pak",
-    "sha256": "8d88c1f491a1142e7ac5077cf225c85dcbf1b5fa2bfe0c8b7f8deb4cdb89a2b8",
-    "size": 13533424
+    "version": "1.0.15",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.15.pak",
+    "sha256": "06a0ee62e77491537ca42e3dc13f2b9c9b690c0dd0851a5b0445f0608097da13",
+    "size": 13575776
   }
 }
