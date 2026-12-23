@@ -1,18 +1,24 @@
 {
-  "version": "1.0.10",
+  "version": "1.0.11",
   "notes": [
-    "Меню музыки в игре на M: Spotify и YouTube",
-    "Музыка убрана из лаунчера"
+    "Времена года: фон лаунчера и меню игры меняется по сезону",
+    "Новый вид лаунчера: узкое меню, картинка сезона на всех страницах, новое колесо",
+    "Скин из лаунчера сразу работает в игре; из стандартных скинов только Стив",
+    "Мягкий стиль меню выбора мира, создания мира, серверов и настроек",
+    "5 новых небес: голубое сияние, светлые, золотые, фиолетовые и красные лучи",
+    "Водяной знак «Центр» сверху по центру",
+    "Фейк плеер: АФК и щит отдельно, щит с задержкой 5 тиков",
+    "Исправлены промокоды; новые звуки ударов и кнопок"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.10.zup",
-    "sha256": "5825aac13c7442db2377aa84aa6d33f16e94f788b04e429b189096e353e4a370",
-    "size": 2516966
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.11.zup",
+    "sha256": "69f7c55744a3907833b94948479d0069cb6c2f71898110297bd2d900c143bfd3",
+    "size": 3367789
   },
   "core": {
-    "version": "1.0.8",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.8.pak",
-    "sha256": "e93f803b7b2ca404cdded1550db9182aab07e0edf8b30d2fc1febc6fc19e5111",
-    "size": 10743600
+    "version": "1.0.9",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.9.pak",
+    "sha256": "c1d00c2bfc877a370cd0b1e001e2a84dfd251c62b70aa8bdfcd7cb97ebcfd567",
+    "size": 11835280
   }
 }
