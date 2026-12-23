@@ -1,18 +1,22 @@
 {
-  "version": "1.0.12",
+  "version": "1.0.13",
   "notes": [
-    "Водяной знак «Центр» теперь включается сам: время, Zyron, FPS, пинг, скорость и координаты сверху по центру",
-    "Колесо в лаунчере видно целиком сразу, без прокрутки"
+    "Новый водяной знак «Лента»: живая полоса с логотипом, FPS, пингом, часами и координатами",
+    "Линии скорости по краям экрана при быстром движении",
+    "Новые модули HUD: CPS и блок под прицелом",
+    "Много новой косметики: следы, ауры, шарики, нимбы, пар изо рта",
+    "Частицы сезона в меню: снег, лепестки, искры, листья",
+    "Новости и сезонные задания в лаунчере"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.12.zup",
-    "sha256": "abb6e8c9883db76e30b9a24034eaff333afbba4248c114968eee6c24f12fe202",
-    "size": 3368007
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.13.zup",
+    "sha256": "1f74f0fc31ec20357121c6829730a68a2aedf834287c7989b3a306f2388272bd",
+    "size": 3371593
   },
   "core": {
-    "version": "1.0.10",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.10.pak",
-    "sha256": "74f116110adf2da7af0d5fae58a3633dfffcbcf89b447f474aa4eaaa62468134",
-    "size": 11835888
+    "version": "1.0.11",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.11.pak",
+    "sha256": "50f713db40c9397f13905fdeff298ad8316eb7f79f99857481142b73db278a3b",
+    "size": 11725712
   }
 }
