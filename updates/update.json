@@ -1,24 +1,18 @@
 {
-  "version": "1.0.11",
+  "version": "1.0.12",
   "notes": [
-    "Времена года: фон лаунчера и меню игры меняется по сезону",
-    "Новый вид лаунчера: узкое меню, картинка сезона на всех страницах, новое колесо",
-    "Скин из лаунчера сразу работает в игре; из стандартных скинов только Стив",
-    "Мягкий стиль меню выбора мира, создания мира, серверов и настроек",
-    "5 новых небес: голубое сияние, светлые, золотые, фиолетовые и красные лучи",
-    "Водяной знак «Центр» сверху по центру",
-    "Фейк плеер: АФК и щит отдельно, щит с задержкой 5 тиков",
-    "Исправлены промокоды; новые звуки ударов и кнопок"
+    "Водяной знак «Центр» теперь включается сам: время, Zyron, FPS, пинг, скорость и координаты сверху по центру",
+    "Колесо в лаунчере видно целиком сразу, без прокрутки"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.11.zup",
-    "sha256": "69f7c55744a3907833b94948479d0069cb6c2f71898110297bd2d900c143bfd3",
-    "size": 3367789
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.12.zup",
+    "sha256": "abb6e8c9883db76e30b9a24034eaff333afbba4248c114968eee6c24f12fe202",
+    "size": 3368007
   },
   "core": {
-    "version": "1.0.9",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.9.pak",
-    "sha256": "c1d00c2bfc877a370cd0b1e001e2a84dfd251c62b70aa8bdfcd7cb97ebcfd567",
-    "size": 11835280
+    "version": "1.0.10",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.10.pak",
+    "sha256": "74f116110adf2da7af0d5fae58a3633dfffcbcf89b447f474aa4eaaa62468134",
+    "size": 11835888
   }
 }
