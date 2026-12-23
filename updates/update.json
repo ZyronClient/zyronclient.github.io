@@ -1,22 +1,24 @@
 {
-  "version": "1.0.13",
+  "version": "1.0.14",
   "notes": [
-    "Новый водяной знак «Лента»: живая полоса с логотипом, FPS, пингом, часами и координатами",
-    "Линии скорости по краям экрана при быстром движении",
-    "Новые модули HUD: CPS и блок под прицелом",
-    "Много новой косметики: следы, ауры, шарики, нимбы, пар изо рта",
-    "Частицы сезона в меню: снег, лепестки, искры, листья",
-    "Новости и сезонные задания в лаунчере"
+    "Новое главное меню игры: луна, твой персонаж и стеклянные кнопки",
+    "Новый гардероб: живые модели, поиск и большая примерочная",
+    "Ножи заново: M9 Байонет, керамбит, бабочка и другие, 10 скинов",
+    "Часы на руку: 8 моделей",
+    "Питомцы: Pioneer, дракончик, кот, ангелочек, демонёнок",
+    "Новые шапки, катана, лягушонок и нимб «Чёрная дыра»",
+    "Полупрозрачное меню визуалов",
+    "Новая загрузка лаунчера"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.13.zup",
-    "sha256": "1f74f0fc31ec20357121c6829730a68a2aedf834287c7989b3a306f2388272bd",
-    "size": 3371593
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.14.zup",
+    "sha256": "75c9b27911e10a73d8c6b44a3c536e29f3a15710b7882e75dc48c6dca5dd733f",
+    "size": 3377779
   },
   "core": {
-    "version": "1.0.11",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.11.pak",
-    "sha256": "50f713db40c9397f13905fdeff298ad8316eb7f79f99857481142b73db278a3b",
-    "size": 11725712
+    "version": "1.0.12",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.12.pak",
+    "sha256": "d0ac1c4c4f18b7046977dfe8d1ea5e4647bd3e1d77e6cf89d129956c3d41a510",
+    "size": 12575888
   }
 }
