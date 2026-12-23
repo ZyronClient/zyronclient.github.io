@@ -1,24 +1,23 @@
 {
-  "version": "1.0.14",
+  "version": "1.0.15",
   "notes": [
-    "Новое главное меню игры: луна, твой персонаж и стеклянные кнопки",
-    "Новый гардероб: живые модели, поиск и большая примерочная",
-    "Ножи заново: M9 Байонет, керамбит, бабочка и другие, 10 скинов",
-    "Часы на руку: 8 моделей",
-    "Питомцы: Pioneer, дракончик, кот, ангелочек, демонёнок",
-    "Новые шапки, катана, лягушонок и нимб «Чёрная дыра»",
-    "Полупрозрачное меню визуалов",
-    "Новая загрузка лаунчера"
+    "Всё в игре стало гладким: меню, пауза, шрифт и иконки",
+    "Своя заставка ZC при запуске и загрузке мира",
+    "Новые уведомления под прицелом",
+    "Крылья Rocker и Chains, ступенчатая шапка Santa, новый Verity",
+    "Новый удар Block в Swing Animations",
+    "Головы мобов в карточке противника",
+    "Исправления: голова в меню, ник целиком, поиск в гардеробе"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.14.zup",
-    "sha256": "75c9b27911e10a73d8c6b44a3c536e29f3a15710b7882e75dc48c6dca5dd733f",
-    "size": 3377779
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.15.zup",
+    "sha256": "8a695ccafef7e1e0bc27ea446018d6a19bba9f29458edec1cd6afda9726bfb96",
+    "size": 3378501
   },
   "core": {
-    "version": "1.0.12",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.12.pak",
-    "sha256": "d0ac1c4c4f18b7046977dfe8d1ea5e4647bd3e1d77e6cf89d129956c3d41a510",
-    "size": 12575888
+    "version": "1.0.13",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.13.pak",
+    "sha256": "a4cd8e350db4a51e0325f3ff96df29d1cbe96b032f7b817a16d85c8ba469c25e",
+    "size": 13348768
   }
 }
