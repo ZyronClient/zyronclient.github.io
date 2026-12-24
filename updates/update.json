@@ -1,20 +1,20 @@
 {
-  "version": "1.0.17",
+  "version": "1.0.18",
   "notes": [
-    "Вкладка Player с музыкой в меню клиента",
-    "YouTube Music без входа: напиши песню, и она включится сама",
-    "Песни Spotify открываются в приложении Spotify",
-    "Значки музыкальных сервисов"
+    "Музыка играет в клиенте, окно больше не выскакивает",
+    "Spotify: поиск любой песни и плейлисты без входа",
+    "Любимые песни по сердечку",
+    "Новые маски, костюмы и Audius убраны"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.17.zup",
-    "sha256": "c862d439ce64843d0ac5a5d8aa82c786053406830987af0b1c25ba1ebb30d999",
-    "size": 3384029
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.18.zup",
+    "sha256": "44b96dcc0ab63c8721976a9a63f0412c460e221fe06069a662ef033852c6da52",
+    "size": 3386475
   },
   "core": {
-    "version": "1.0.15",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.15.pak",
-    "sha256": "06a0ee62e77491537ca42e3dc13f2b9c9b690c0dd0851a5b0445f0608097da13",
-    "size": 13575776
+    "version": "1.0.16",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.16.pak",
+    "sha256": "78fb552bdfab4e67aadee872ef00f9caa8601624f64230f56b5502a19e19ef1f",
+    "size": 13573248
   }
 }
