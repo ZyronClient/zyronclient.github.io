@@ -1,20 +1,21 @@
 {
-  "version": "1.0.19",
+  "version": "1.0.20",
   "notes": [
-    "Песни прямо в меню: выбирай и включай без окон и вкладок",
-    "Популярное: сегодняшний чарт России, Украины и мира",
-    "SoundCloud без входа",
-    "Любимые песни на каждой странице"
+    "Громкость музыки: ползунок, колёсико и Alt с плюсом и минусом",
+    "39 шапок: старые переделаны вручную и 8 новых",
+    "26 новых рюкзаков",
+    "Dynamic Island, Glint Color, Shulker Preview и TNT Timer",
+    "Pack Studio теперь иконкой в главном меню игры"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.19.zup",
-    "sha256": "d8eee228df04100de0822206e7ce41beb6342a99ab1edf3228668d759895f664",
-    "size": 3390404
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.20.zup",
+    "sha256": "71cb24fd0417b706f858cb8fbe49ae1e9b3e05db37f511ea7788da1a307fe2fa",
+    "size": 3389670
   },
   "core": {
-    "version": "1.0.17",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.17.pak",
-    "sha256": "c4f45da5461e3c2159122ad2941622cca723eae3b54d9cea17979f08d001cbe3",
-    "size": 13575936
+    "version": "1.0.18",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.18.pak",
+    "sha256": "143e31d938703fc6e1cf23024f0bbd15a559f8a35c4620f69a287ce6e3a4c8d4",
+    "size": 13641152
   }
 }
