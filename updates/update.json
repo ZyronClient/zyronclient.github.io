@@ -1,20 +1,20 @@
 {
-  "version": "1.0.18",
+  "version": "1.0.19",
   "notes": [
-    "Музыка играет в клиенте, окно больше не выскакивает",
-    "Spotify: поиск любой песни и плейлисты без входа",
-    "Любимые песни по сердечку",
-    "Новые маски, костюмы и Audius убраны"
+    "Песни прямо в меню: выбирай и включай без окон и вкладок",
+    "Популярное: сегодняшний чарт России, Украины и мира",
+    "SoundCloud без входа",
+    "Любимые песни на каждой странице"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.18.zup",
-    "sha256": "44b96dcc0ab63c8721976a9a63f0412c460e221fe06069a662ef033852c6da52",
-    "size": 3386475
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.19.zup",
+    "sha256": "d8eee228df04100de0822206e7ce41beb6342a99ab1edf3228668d759895f664",
+    "size": 3390404
   },
   "core": {
-    "version": "1.0.16",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.16.pak",
-    "sha256": "78fb552bdfab4e67aadee872ef00f9caa8601624f64230f56b5502a19e19ef1f",
-    "size": 13573248
+    "version": "1.0.17",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.17.pak",
+    "sha256": "c4f45da5461e3c2159122ad2941622cca723eae3b54d9cea17979f08d001cbe3",
+    "size": 13575936
   }
 }
