@@ -1,21 +1,22 @@
 {
-  "version": "1.0.20",
+  "version": "1.0.21",
   "notes": [
-    "Громкость музыки: ползунок, колёсико и Alt с плюсом и минусом",
-    "39 шапок: старые переделаны вручную и 8 новых",
-    "26 новых рюкзаков",
-    "Dynamic Island, Glint Color, Shulker Preview и TNT Timer",
-    "Pack Studio теперь иконкой в главном меню игры"
+    "Чат прямо в клиенте",
+    "Танцы как в оригинале и новые эмоции",
+    "28 крыльев, 14 нимбов, хвосты, ушки, шарфы и свитера заново",
+    "Питомцы Gassdent, Kerytay, TargetPvPer и супер легендарный Rider_Storm",
+    "Анимация ножа-бабочки и слова песни в мире",
+    "Новый вид лаунчера и новые звуки"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.20.zup",
-    "sha256": "71cb24fd0417b706f858cb8fbe49ae1e9b3e05db37f511ea7788da1a307fe2fa",
-    "size": 3389670
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.21.zup",
+    "sha256": "4e1a40801b9bd3c00f0ab91509ce1af3c2aee0f4a5a7d18ca6ab819262370354",
+    "size": 3423519
   },
   "core": {
-    "version": "1.0.18",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.18.pak",
-    "sha256": "143e31d938703fc6e1cf23024f0bbd15a559f8a35c4620f69a287ce6e3a4c8d4",
-    "size": 13641152
+    "version": "1.0.19",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.19.pak",
+    "sha256": "62e82178eec16857446f196ba549a16bac136c80abcde2e1c7ae7bee6a56d175",
+    "size": 9191888
   }
 }
