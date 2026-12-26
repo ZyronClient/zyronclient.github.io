@@ -1,23 +1,20 @@
 {
-  "version": "1.0.22",
+  "version": "1.0.23",
   "notes": [
-    "Новые питомцы: Поющий унитаз, Капибара, Дракон Края",
-    "Скин Rider_Storm",
-    "Косметика не мешает друг другу",
-    "Подпись обновлений",
-    "Лаунчер без звуков кнопок"
+    "Гладкие крылья без кубиков",
+    "Выбор вида крыльев: Гладкие или Пиксельные"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.22.zup",
-    "sha256": "876cfc3705fc179c752a75a07113741b5c7359b30c09463c9ad75bf1039a51ed",
-    "size": 3375463,
-    "tree": "9036c3ce9dc013b990f27d294522bfdac7abbfed13afe53163ae94f4b4393672"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.23.zup",
+    "sha256": "a3277dda07b6860e6f84a6e4731058e9c937d7997d437d75daf5819ce1476ad0",
+    "size": 3375561,
+    "tree": "079e12151b5302e45d056dce338d80dc6c9a7fbade3057d8ee1777750ab840bf"
   },
   "core": {
-    "version": "1.0.20",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.20.pak",
-    "sha256": "7978e88fbc2517597b49f7564301f0d594c7de0d42f660a078e845b34de866b2",
-    "size": 9205344
+    "version": "1.0.21",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.21.pak",
+    "sha256": "aaefd5b4b094584531fad9120eb51eade721b615e58a2398d63d31ea36bdceb3",
+    "size": 9217808
   },
-  "sig": "TxqElqwr3bD4PJAb+pHPV3ebmlCnU7LpLs6NdWQJLM0rDHzIKkneEziFNknFZNmd/zlPuUdoMgeSf8D9CY+bBA=="
+  "sig": "lVx0JxyGBb/1AqnQVeKmgk1iFTMI9G4cDM7DeHAEos31RvfjoFFUnH6VgcmbffJj/AfPrX6tmVqDmBbvJWnQCg=="
 }
