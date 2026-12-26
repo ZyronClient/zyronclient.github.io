@@ -1,22 +1,23 @@
 {
-  "version": "1.0.21",
+  "version": "1.0.22",
   "notes": [
-    "Чат прямо в клиенте",
-    "Танцы как в оригинале и новые эмоции",
-    "28 крыльев, 14 нимбов, хвосты, ушки, шарфы и свитера заново",
-    "Питомцы Gassdent, Kerytay, TargetPvPer и супер легендарный Rider_Storm",
-    "Анимация ножа-бабочки и слова песни в мире",
-    "Новый вид лаунчера и новые звуки"
+    "Новые питомцы: Поющий унитаз, Капибара, Дракон Края",
+    "Скин Rider_Storm",
+    "Косметика не мешает друг другу",
+    "Подпись обновлений",
+    "Лаунчер без звуков кнопок"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.21.zup",
-    "sha256": "4e1a40801b9bd3c00f0ab91509ce1af3c2aee0f4a5a7d18ca6ab819262370354",
-    "size": 3423519
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.22.zup",
+    "sha256": "876cfc3705fc179c752a75a07113741b5c7359b30c09463c9ad75bf1039a51ed",
+    "size": 3375463,
+    "tree": "9036c3ce9dc013b990f27d294522bfdac7abbfed13afe53163ae94f4b4393672"
   },
   "core": {
-    "version": "1.0.19",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.19.pak",
-    "sha256": "62e82178eec16857446f196ba549a16bac136c80abcde2e1c7ae7bee6a56d175",
-    "size": 9191888
-  }
+    "version": "1.0.20",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.20.pak",
+    "sha256": "7978e88fbc2517597b49f7564301f0d594c7de0d42f660a078e845b34de866b2",
+    "size": 9205344
+  },
+  "sig": "TxqElqwr3bD4PJAb+pHPV3ebmlCnU7LpLs6NdWQJLM0rDHzIKkneEziFNknFZNmd/zlPuUdoMgeSf8D9CY+bBA=="
 }
