@@ -1,20 +1,20 @@
 {
-  "version": "1.0.23",
+  "version": "1.0.24",
   "notes": [
-    "Гладкие крылья без кубиков",
-    "Выбор вида крыльев: Гладкие или Пиксельные"
+    "Убран лишний скин",
+    "Правка отображения срока ключа"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.23.zup",
-    "sha256": "a3277dda07b6860e6f84a6e4731058e9c937d7997d437d75daf5819ce1476ad0",
-    "size": 3375561,
-    "tree": "079e12151b5302e45d056dce338d80dc6c9a7fbade3057d8ee1777750ab840bf"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.24.zup",
+    "sha256": "1e449b402a7947d40465dd59ce1598905c02cef76589cab79169cb5e1e4fb504",
+    "size": 3376137,
+    "tree": "edcec5a28f67faa8eae1e449016794716d7f4418f34cbe953e6badd404a1904e"
   },
   "core": {
-    "version": "1.0.21",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.21.pak",
-    "sha256": "aaefd5b4b094584531fad9120eb51eade721b615e58a2398d63d31ea36bdceb3",
-    "size": 9217808
+    "version": "1.0.22",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.22.pak",
+    "sha256": "32b63b3057e31aabbc8f8d0e4604a1a9d11ff01902863b093a4b9a0b7d5bb9f0",
+    "size": 9215600
   },
-  "sig": "lVx0JxyGBb/1AqnQVeKmgk1iFTMI9G4cDM7DeHAEos31RvfjoFFUnH6VgcmbffJj/AfPrX6tmVqDmBbvJWnQCg=="
+  "sig": "bGeP0tGcX76pyiHyZxpcnPUmT9GYezTsUgG5obJ1HxesRFZ8Ft/NIN7RHXIye609+Ve4d6C0SKSaKOGoPMLADA=="
 }
