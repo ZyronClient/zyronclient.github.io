@@ -1,20 +1,20 @@
 {
-  "version": "1.0.24",
+  "version": "1.0.25",
   "notes": [
-    "Убран лишний скин",
-    "Правка отображения срока ключа"
+    "Профиль больше не сбрасывается на Основной",
+    "Игровые настройки сохраняются сразу"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.24.zup",
-    "sha256": "1e449b402a7947d40465dd59ce1598905c02cef76589cab79169cb5e1e4fb504",
-    "size": 3376137,
-    "tree": "edcec5a28f67faa8eae1e449016794716d7f4418f34cbe953e6badd404a1904e"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.25.zup",
+    "sha256": "9c0cb68e1ca16742e71979460ce4e7971520748e233828ba6d7f2975933c4bd5",
+    "size": 3376521,
+    "tree": "9bf87731626e4ae22e45ce4492a1fbf4bb81722a35ba5f1b8eb2c50b529fb8ea"
   },
   "core": {
-    "version": "1.0.22",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.22.pak",
-    "sha256": "32b63b3057e31aabbc8f8d0e4604a1a9d11ff01902863b093a4b9a0b7d5bb9f0",
-    "size": 9215600
+    "version": "1.0.23",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.23.pak",
+    "sha256": "b56a40712ee0a6093693e92dec91179c67921d098879cbe29d1260c0697dffbc",
+    "size": 9215632
   },
-  "sig": "bGeP0tGcX76pyiHyZxpcnPUmT9GYezTsUgG5obJ1HxesRFZ8Ft/NIN7RHXIye609+Ve4d6C0SKSaKOGoPMLADA=="
+  "sig": "Ti6jPREBTOmueJjg4rH9s7tks+PiOdnAw2INWfgdJa4Ms1+NrMXcmLgaBSnxfz8/rYfuSIhk+LTFvUaLfxavCw=="
 }
