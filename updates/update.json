@@ -1,20 +1,20 @@
 {
-  "version": "1.0.27",
+  "version": "1.0.28",
   "notes": [
-    "Небо Грозовой ливень",
-    "Наведение по взгляду надёжнее"
+    "Новые эффекты убийства: Взрыв и Пламя",
+    "Выбор в модуле KillEffects"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.27.zup",
-    "sha256": "16a3406a03fade904103a56f5f99104819726a59330ce730a5d18e6c256cb92e",
-    "size": 3377161,
-    "tree": "0b88176456f4891608e0f31ba5dbdaaf6f4ce5b9b26d12fae30c73f92ff0263d"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.28.zup",
+    "sha256": "770038ddef5bc7f35cb17f33e1147a21b79f947e5503f9f1f0332bf0346b84cb",
+    "size": 3377347,
+    "tree": "db78d7eef5e66f71f09cc0f7add87dbc1715226b0a02360b107b7d2ef1d25894"
   },
   "core": {
-    "version": "1.0.25",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.25.pak",
-    "sha256": "6494a3a2237a72b1654230ba4bfffa115c23b925bbebd5a9cffd4704717bda43",
-    "size": 9217808
+    "version": "1.0.26",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.26.pak",
+    "sha256": "a46f7943408e9ad47222424a56e32a71c84efc6948cc50cd74f708107636357e",
+    "size": 9218256
   },
-  "sig": "R4YcMhMce66rScDNbPiLi37e3Cd/z/v6kA15M/QZi98A6NBdFw2s0UzWuizXs+BAJYVS8rZmOEcSJhq4csCyBQ=="
+  "sig": "iHkyQaNYiCShZDeBdXfLDiT1VZqDBDhzz567TTFCR0dIfe45GnBwTlZMoliNks4o3proguyzUgBj/UCW2g2rAA=="
 }
