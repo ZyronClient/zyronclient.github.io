@@ -1,20 +1,20 @@
 {
-  "version": "1.0.28",
+  "version": "1.0.29",
   "notes": [
-    "Новые эффекты убийства: Взрыв и Пламя",
-    "Выбор в модуле KillEffects"
+    "Эмоции в главном меню",
+    "Колесо эмоций (N) и танцев (H) на экране меню"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.28.zup",
-    "sha256": "2accb53c6b08d97cf6450634d39a8b00e255c92a6e3bb628cbcc92c8dbfb8e60",
-    "size": 3377688,
-    "tree": "b7c75d57113259ba5b2450c07ce07f827259f0cab08ad8b7fc137813aa6e8e50"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.29.zup",
+    "sha256": "4e57d3898808c198744e4e79aee6380f97b817c627b2df97165a7581a9e4ce47",
+    "size": 3377802,
+    "tree": "e1e22938c7697be38d8b1defb72bc9386ad5bafc0ef83ff1250e98e06d7e0991"
   },
   "core": {
-    "version": "1.0.26",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.26.pak",
-    "sha256": "a46f7943408e9ad47222424a56e32a71c84efc6948cc50cd74f708107636357e",
-    "size": 9218256
+    "version": "1.0.27",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.27.pak",
+    "sha256": "85b75a8ac23cb3d30dc6ea4c8af703be76d48b66180838df5e3c26c7be423c7a",
+    "size": 9219136
   },
-  "sig": "s8nzkkeHvrQPjQPkaHpLp1tyu02Em8HweIdJdk8x26z5c5/nSlwvoAG0NBC0JAX+f+RWhKNrfdyIldYoLKoYDQ=="
+  "sig": "uv50vRlDVLhuDoQsmFCtvUKuQL60rshwWGJC+MBz2TlbWAtC5SBUDLu872zQzzpsZDKYys5iVdw694pRzeYgDw=="
 }
