@@ -1,22 +1,20 @@
 {
-  "version": "1.0.26",
+  "version": "1.0.27",
   "notes": [
-    "Атмосфера в Энде",
-    "Вода с настоящими волнами",
-    "Цель по взгляду",
-    "Убрана Аура Hearts"
+    "Небо Грозовой ливень",
+    "Наведение по взгляду надёжнее"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.26.zup",
-    "sha256": "3fb4f504d7f69dda4654fd82bbfe6fbc2c64b5e269fcb2e0bc55743e6f9f6a8a",
-    "size": 3376914,
-    "tree": "2de03a42148ece13650ba4ced2c29eaf7c2cdba4d2e5adb60cecf35d4f3e7bc5"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.27.zup",
+    "sha256": "16a3406a03fade904103a56f5f99104819726a59330ce730a5d18e6c256cb92e",
+    "size": 3377161,
+    "tree": "0b88176456f4891608e0f31ba5dbdaaf6f4ce5b9b26d12fae30c73f92ff0263d"
   },
   "core": {
-    "version": "1.0.24",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.24.pak",
-    "sha256": "588b951714e7d67c2dc1c8dc519db6087b7b5480703f3d42d0a1e166bf4e7e65",
-    "size": 9217408
+    "version": "1.0.25",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.25.pak",
+    "sha256": "6494a3a2237a72b1654230ba4bfffa115c23b925bbebd5a9cffd4704717bda43",
+    "size": 9217808
   },
-  "sig": "7KrfjgPzEjVVZAQyyZqjUBS360uFh3bXzJkqUeWGQk7W4PD4rriLtF/2sWofrlKOvd8g+Em24dzskyOSR5E0DA=="
+  "sig": "R4YcMhMce66rScDNbPiLi37e3Cd/z/v6kA15M/QZi98A6NBdFw2s0UzWuizXs+BAJYVS8rZmOEcSJhq4csCyBQ=="
 }
