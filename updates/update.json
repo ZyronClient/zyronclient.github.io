@@ -6,9 +6,9 @@
   ],
   "app": {
     "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.28.zup",
-    "sha256": "770038ddef5bc7f35cb17f33e1147a21b79f947e5503f9f1f0332bf0346b84cb",
-    "size": 3377347,
-    "tree": "db78d7eef5e66f71f09cc0f7add87dbc1715226b0a02360b107b7d2ef1d25894"
+    "sha256": "2accb53c6b08d97cf6450634d39a8b00e255c92a6e3bb628cbcc92c8dbfb8e60",
+    "size": 3377688,
+    "tree": "b7c75d57113259ba5b2450c07ce07f827259f0cab08ad8b7fc137813aa6e8e50"
   },
   "core": {
     "version": "1.0.26",
@@ -16,5 +16,5 @@
     "sha256": "a46f7943408e9ad47222424a56e32a71c84efc6948cc50cd74f708107636357e",
     "size": 9218256
   },
-  "sig": "iHkyQaNYiCShZDeBdXfLDiT1VZqDBDhzz567TTFCR0dIfe45GnBwTlZMoliNks4o3proguyzUgBj/UCW2g2rAA=="
+  "sig": "s8nzkkeHvrQPjQPkaHpLp1tyu02Em8HweIdJdk8x26z5c5/nSlwvoAG0NBC0JAX+f+RWhKNrfdyIldYoLKoYDQ=="
 }
