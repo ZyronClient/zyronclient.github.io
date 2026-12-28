@@ -1,20 +1,22 @@
 {
-  "version": "1.0.25",
+  "version": "1.0.26",
   "notes": [
-    "Профиль больше не сбрасывается на Основной",
-    "Игровые настройки сохраняются сразу"
+    "Атмосфера в Энде",
+    "Вода с настоящими волнами",
+    "Цель по взгляду",
+    "Убрана Аура Hearts"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.25.zup",
-    "sha256": "9c0cb68e1ca16742e71979460ce4e7971520748e233828ba6d7f2975933c4bd5",
-    "size": 3376521,
-    "tree": "9bf87731626e4ae22e45ce4492a1fbf4bb81722a35ba5f1b8eb2c50b529fb8ea"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.26.zup",
+    "sha256": "3fb4f504d7f69dda4654fd82bbfe6fbc2c64b5e269fcb2e0bc55743e6f9f6a8a",
+    "size": 3376914,
+    "tree": "2de03a42148ece13650ba4ced2c29eaf7c2cdba4d2e5adb60cecf35d4f3e7bc5"
   },
   "core": {
-    "version": "1.0.23",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.23.pak",
-    "sha256": "b56a40712ee0a6093693e92dec91179c67921d098879cbe29d1260c0697dffbc",
-    "size": 9215632
+    "version": "1.0.24",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.24.pak",
+    "sha256": "588b951714e7d67c2dc1c8dc519db6087b7b5480703f3d42d0a1e166bf4e7e65",
+    "size": 9217408
   },
-  "sig": "Ti6jPREBTOmueJjg4rH9s7tks+PiOdnAw2INWfgdJa4Ms1+NrMXcmLgaBSnxfz8/rYfuSIhk+LTFvUaLfxavCw=="
+  "sig": "7KrfjgPzEjVVZAQyyZqjUBS360uFh3bXzJkqUeWGQk7W4PD4rriLtF/2sWofrlKOvd8g+Em24dzskyOSR5E0DA=="
 }
