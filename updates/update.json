@@ -1,14 +1,14 @@
 {
-  "version": "1.0.31",
+  "version": "1.0.32",
   "notes": [
     "Исправления и улучшения",
     "Срок прежних ключей закончился, для входа нужен новый ключ"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.31.zup",
-    "sha256": "63ae2374772be53730d7560edb48fece132e63b7d529d342c50471744e44acc6",
-    "size": 3322383,
-    "tree": "4544df925beef35145880b4da08379046a42130079855be8693a0fe52a2188c7"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.32.zup",
+    "sha256": "e4c24e8b54a7a6362a23510db788e63added51a540965442431b2f7c4f3e9278",
+    "size": 3330722,
+    "tree": "7b32894c303fd5b99daf17e5e703b026e6db12d9a3561f905729417914bbea1c"
   },
   "core": {
     "version": "1.0.28",
@@ -16,5 +16,5 @@
     "sha256": "ee83b5e9b059941cc19e74ce2dae8dedfdf1bfa351a2f145688348a451ac827d",
     "size": 9353104
   },
-  "sig": "NR0a18ulV0BJwQe37t565fd96SZ758Xy8UX0pxv0BCemsz3fPV/Aw687IkbYkuY2abneShvyX2klmHlNqxdIBw=="
+  "sig": "81kHRWJjkX8TbCbfss/U0YAlc4Pvp338ALvxmQvEAyl/jHmRfQ65HambEg8j/TlRl/SIz41x0TmF84dpMz4RAQ=="
 }
