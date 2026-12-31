@@ -1,15 +1,14 @@
 {
-  "version": "1.0.30",
+  "version": "1.0.31",
   "notes": [
-    "Новый простой лаунчер",
-    "Косметика из блоков, часть вещей теперь бесплатна",
-    "Новые эффекты убийства, погода и следы"
+    "Исправления и улучшения",
+    "Срок прежних ключей закончился, для входа нужен новый ключ"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.30.zup",
-    "sha256": "3d20eec1328768cf5a5dad0971541c54730327a3163dea2681680ed9de9fa749",
-    "size": 3320318,
-    "tree": "6542f27ef2e04af7c9f2c7f7226bc3ea8c87a91a05a6e727766c555034719cc5"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.31.zup",
+    "sha256": "63ae2374772be53730d7560edb48fece132e63b7d529d342c50471744e44acc6",
+    "size": 3322383,
+    "tree": "4544df925beef35145880b4da08379046a42130079855be8693a0fe52a2188c7"
   },
   "core": {
     "version": "1.0.28",
@@ -17,5 +16,5 @@
     "sha256": "ee83b5e9b059941cc19e74ce2dae8dedfdf1bfa351a2f145688348a451ac827d",
     "size": 9353104
   },
-  "sig": "D754yErQ7B/7z2uP/kaUZ/aCUjnMLACt4GbT+tyia2GKLF4ZeIQpTYSi0C0EGXbSfJ274jHMVv/TinaUw7iRCQ=="
+  "sig": "NR0a18ulV0BJwQe37t565fd96SZ758Xy8UX0pxv0BCemsz3fPV/Aw687IkbYkuY2abneShvyX2klmHlNqxdIBw=="
 }
