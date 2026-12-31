@@ -1,20 +1,21 @@
 {
-  "version": "1.0.29",
+  "version": "1.0.30",
   "notes": [
-    "Эмоции в главном меню",
-    "Колесо эмоций (N) и танцев (H) на экране меню"
+    "Новый простой лаунчер",
+    "Косметика из блоков, часть вещей теперь бесплатна",
+    "Новые эффекты убийства, погода и следы"
   ],
   "app": {
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.29.zup",
-    "sha256": "4e57d3898808c198744e4e79aee6380f97b817c627b2df97165a7581a9e4ce47",
-    "size": 3377802,
-    "tree": "e1e22938c7697be38d8b1defb72bc9386ad5bafc0ef83ff1250e98e06d7e0991"
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/launcher-1.0.30.zup",
+    "sha256": "3d20eec1328768cf5a5dad0971541c54730327a3163dea2681680ed9de9fa749",
+    "size": 3320318,
+    "tree": "6542f27ef2e04af7c9f2c7f7226bc3ea8c87a91a05a6e727766c555034719cc5"
   },
   "core": {
-    "version": "1.0.27",
-    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.27.pak",
-    "sha256": "85b75a8ac23cb3d30dc6ea4c8af703be76d48b66180838df5e3c26c7be423c7a",
-    "size": 9219136
+    "version": "1.0.28",
+    "url": "https://raw.githubusercontent.com/ZYRONCLIENT/zyronclient.github.io/main/updates/zyron-1.0.28.pak",
+    "sha256": "ee83b5e9b059941cc19e74ce2dae8dedfdf1bfa351a2f145688348a451ac827d",
+    "size": 9353104
   },
-  "sig": "uv50vRlDVLhuDoQsmFCtvUKuQL60rshwWGJC+MBz2TlbWAtC5SBUDLu872zQzzpsZDKYys5iVdw694pRzeYgDw=="
+  "sig": "D754yErQ7B/7z2uP/kaUZ/aCUjnMLACt4GbT+tyia2GKLF4ZeIQpTYSi0C0EGXbSfJ274jHMVv/TinaUw7iRCQ=="
 }
